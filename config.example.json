@@ -1,0 +1,16 @@
+{
+  "markets": [
+    {
+      "token_id": "YOUR_TOKEN_ID_HERE",
+      "name": "Example Market",
+      "keywords": ["keyword1", "keyword2"]
+    }
+  ],
+  "check_interval": 300,
+  "min_deviation": 0.05,
+  "min_confidence": 0.6,
+  "max_position": 0.1,
+  "max_portfolio": 0.3,
+  "auto_trade": false,
+  "dry_run": true
+}
